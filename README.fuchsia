@@ -1,0 +1,6 @@
+Name: gmmlib
+URL: n/a
+License: MIT
+License File: LICENSE.md
+Upstream Git: https://github.com/intel/gmmlib
+Description: The Intel(R) Graphics Memory Management Library provides device specific and buffer management for the Intel(R) Graphics Compute Runtime for OpenCL(TM) and the Intel(R) Media Driver for VAAPI.
