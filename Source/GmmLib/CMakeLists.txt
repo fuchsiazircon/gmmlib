@@ -510,7 +510,7 @@ if("${os_name}" STREQUAL "clear-linux-os")
     set(CMAKE_INSTALL_SYSCONFDIR "usr/share/defaults/etc")
 endif()
 
-if(UNIX)
+if(UNIX OR ${CMAKE_SYSTEM_NAME} STREQUAL "Fuchsia")
     include(GNUInstallDirs)
 
     configure_file(${BS_DIR_GMMLIB}/igdgmm.h.in ${CMAKE_BINARY_DIR}/igdgmm.h)
