@@ -614,3 +614,7 @@ if(UNIX OR ${CMAKE_SYSTEM_NAME} STREQUAL "Fuchsia")
     include (CPack)
 
 endif()
+
+if(${CMAKE_SYSTEM_NAME} STREQUAL "Fuchsia")
+	target_link_options(${GMM_LIB_DLL_NAME} PUBLIC -static-libstdc++)
+endif()
